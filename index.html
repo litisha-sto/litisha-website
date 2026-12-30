@@ -1,228 +1,76 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LAZO - Premium Milk Drinks</title>
-<meta name="description" content="Discover LAZO Premium Milk Drinks. A new Flip & Mix experience.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LAZO milk drinks — Quality, Taste, Happiness. Discover our signature Flip & Mix experience in Udaipur.">
+<title>LAZO | Quality • Taste • Happiness</title>
 <style>
-:root {
-  --green:#245c48;
-  --light:#f5f1e5;
-  --orange:#f1a64b;
-  --dark:#183b31;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- margin:0;background:var(--light);color:var(--dark);
- font-family:Arial, sans-serif;
-}
-header{
- display:flex;justify-content:space-between;align-items:center;
- padding:17px 6%;background:#fffdf7;position:sticky;top:0;z-index:10;
- box-shadow:0 2px 12px #183b3110;
-}
-.logo{font-size:30px;font-weight:900;letter-spacing:4px;color:var(--green)}
-nav a{color:var(--dark);text-decoration:none;margin-left:17px;font-size:14px;font-weight:bold}
-.hero{
- padding:65px 7%;display:grid;grid-template-columns:1fr 1fr;
- gap:35px;align-items:center;
- background:linear-gradient(120deg,#e8efdc,#fff3df);
-}
-.eyebrow{color:#bd7830;font-weight:bold;letter-spacing:3px;font-size:12px}
-h1{font-size:58px;line-height:1.05;margin:15px 0;color:var(--green)}
-.hero p{font-size:17px;line-height:1.8;color:#53685c}
-.btn{
- display:inline-block;background:var(--green);color:white;
- padding:14px 24px;border-radius:30px;text-decoration:none;
- font-weight:bold;margin-top:12px;
-}
-.hero-art{
- min-height:310px;border-radius:35px;
- background:linear-gradient(145deg,#d7e8c8,#f5c77f);
- display:flex;align-items:center;justify-content:center;
- position:relative;overflow:hidden;
-}
-.hero-art .cup{
- width:170px;height:205px;border:5px solid #ffffffc9;
- border-radius:18px 18px 42px 42px;
- background:linear-gradient(90deg,#ffffffb5,#ffffff40,#ffffffa8);
- position:relative;box-shadow:0 20px 30px #244b3440;
-}
-.cup:before{
- content:"";position:absolute;top:-14px;left:-12px;
- width:184px;height:20px;border-radius:10px;background:#fff;
- border:2px solid #d5b56d;
-}
-.cup:after{
- content:"LAZO";position:absolute;top:85px;left:0;width:100%;
- text-align:center;font-size:27px;font-weight:900;letter-spacing:3px;color:var(--green);
-}
-.mini-bottle{
- position:absolute;width:55px;height:78px;top:42px;left:calc(50% - 27px);
- border:3px solid #fff;border-radius:12px 12px 7px 7px;
- background:#f2ae4f;z-index:2;box-shadow:0 5px 15px #0002;
-}
-.mini-bottle:before{
- content:"";position:absolute;top:-12px;left:15px;width:19px;height:12px;background:#fff;
-}
-.art-label{
- position:absolute;bottom:22px;background:#fffdf1;color:var(--green);
- padding:10px 17px;border-radius:30px;font-weight:bold;
-}
-section{padding:65px 7%}
-.heading{text-align:center;font-size:34px;color:var(--green);margin:0 0 12px}
-.sub{text-align:center;color:#66766b;line-height:1.7;max-width:600px;margin:0 auto 35px}
-.products{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;
-}
-.product{
- background:#fffdf7;border-radius:23px;padding:23px 15px;text-align:center;
- box-shadow:0 8px 25px #183b310c;border:1px solid #e9e5d9;
-}
-.product .emoji{font-size:48px}
-.product h3{color:var(--green);margin:13px 0 7px}
-.product p{font-size:13px;color:#778078;line-height:1.5}
-.flip{
- background:#245c48;color:white;border-radius:30px;padding:38px;
- display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;
-}
-.flip h2{font-size:34px;color:#f5d18c}
-.flip p{line-height:1.8;color:#e2eee5}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
-.step{background:#ffffff18;border-radius:15px;padding:16px;text-align:center}
-.step b{display:block;color:#f5d18c;font-size:24px;margin-bottom:8px}
-.reward{
- background:#f6d89d;color:#234b39;border-radius:28px;
- padding:35px;text-align:center;
-}
-.reward h2{font-size:30px}
-.reward p{line-height:1.8}
-.reward strong{font-size:23px}
-.contact{text-align:center}
-.contact a{color:var(--green);font-weight:bold;margin:8px;display:inline-block}
-footer{background:#183b31;color:#e8eee7;text-align:center;padding:30px 15px;line-height:2}
-footer .logo{color:#f5d18c}
-@media(max-width:700px){
- header{display:block;text-align:center}
- nav{margin-top:13px}
- nav a{margin:0 7px;font-size:12px}
- .hero{grid-template-columns:1fr;padding:45px 6%}
- h1{font-size:43px}
- .hero-art{min-height:280px}
- .flip{grid-template-columns:1fr;padding:27px}
- .steps{grid-template-columns:1fr}
- section{padding:48px 6%}
- .heading{font-size:29px}
-}
+:root{--green:#14543d;--deep:#0b3829;--cream:#fff9ed;--orange:#f28b35;--ink:#20372d;--muted:#68786e;--line:#e9e2d3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{background:#fffdf7;position:sticky;top:0;z-index:20;box-shadow:0 3px 18px #163c2c12}
+.head{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:32px;font-weight:900;letter-spacing:4px;color:var(--green);text-decoration:none}.brand small{display:block;font-size:9px;letter-spacing:2px;text-align:center}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-size:14px;font-weight:700;color:var(--ink)}nav a:hover{color:var(--orange)}
+.hero{background:linear-gradient(120deg,#e5f0dc,#fff0d8);padding:70px 0}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.kicker{color:#b66c29;font-size:12px;font-weight:800;letter-spacing:3px}.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;color:var(--green);margin:14px 0}.hero p{font-size:18px;line-height:1.7;color:#53685c;max-width:560px}
+.btn{display:inline-block;border:0;border-radius:30px;padding:14px 23px;background:var(--green);color:white;text-decoration:none;font-weight:800;cursor:pointer}.btn.orange{background:var(--orange)}.hero-art{min-height:340px;border-radius:30px;background:radial-gradient(circle at 50% 35%,#fff9e8,#c9dfb7);display:grid;place-items:center;position:relative;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;background:#ffffff66}.hero-art:before{width:260px;height:260px;left:-90px;bottom:-130px}.hero-art:after{width:220px;height:220px;right:-70px;top:-100px}
+.cup{width:150px;height:190px;border:5px solid #fff;border-radius:12px 12px 38px 38px;background:linear-gradient(90deg,#ffffffa8,#fff5,#ffffff99),var(--drink,#b87945);position:relative;box-shadow:0 18px 25px #244b3430;transform:perspective(400px) rotateX(-3deg)}
+.cup:before{content:"";position:absolute;top:-14px;left:-10px;width:160px;height:20px;border-radius:9px;background:#f8f7ed;border:2px solid #d7d1bd}
+.cup:after{content:"LAZO";position:absolute;top:78px;left:0;width:100%;text-align:center;font-size:25px;font-weight:900;letter-spacing:2px;color:white;text-shadow:0 1px 3px #3338}
+.mini{position:absolute;z-index:2;width:48px;height:68px;top:-54px;left:47px;border-radius:9px 9px 6px 6px;border:3px solid white;background:var(--flavour,#e9a23c);box-shadow:0 4px 9px #0002}
+.mini:before{content:"";position:absolute;width:18px;height:10px;top:-10px;left:12px;border-radius:4px;background:#f8f7ed;border:1px solid #ccc}
+.hero-sticker{position:absolute;bottom:20px;left:20px;background:#fffdf0;padding:10px 16px;border-radius:25px;color:var(--green);font-weight:900}
+section{padding:66px 0}.section-title{text-align:center;color:var(--green);font-size:clamp(28px,4vw,38px);margin:0 0 10px}.section-sub{text-align:center;color:var(--muted);line-height:1.6;margin:0 auto 34px;max-width:650px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:#fff;border:1px solid var(--line);border-radius:23px;padding:22px;text-align:center;box-shadow:0 8px 24px #163c2c0c}.product-art{height:190px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(145deg,#fffdf6,#f4efdf);overflow:hidden}.product-art .cup{transform:scale(.78);transform-origin:center}.product h3{color:var(--green);margin:18px 0 7px}.product p{color:var(--muted);font-size:14px;line-height:1.5;margin:0}
+.flip-box{background:var(--green);color:white;border-radius:28px;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.flip-box h2{color:#f8d18b;font-size:36px;margin:10px 0}.flip-box p{line-height:1.8;color:#e7f0e9}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:#ffffff18;border-radius:16px;padding:18px 10px;text-align:center}.step b{display:block;color:#ffd88f;font-size:25px;margin-bottom:8px}
+.reward{background:#f6d99e;border-radius:25px;text-align:center;padding:35px 20px;color:#254a38}.reward h2{margin:8px 0}.reward strong{font-size:clamp(22px,3vw,30px)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:stretch}.contact-card{background:white;border:1px solid var(--line);border-radius:22px;padding:25px}.contact-card h3{color:var(--green);margin-top:0}.address{line-height:1.8;color:#53685c}.map{width:100%;height:390px;border:0;border-radius:16px}
+.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.socials .btn{font-size:14px;padding:12px 17px}
+.login-note{background:#fff;border:1px dashed #c8bfae;border-radius:15px;padding:15px;color:var(--muted);line-height:1.6}
+footer{background:var(--deep);color:#edf3e9;text-align:center;padding:34px 15px;line-height:2}footer .brand{color:#f7d28f}
+@media(max-width:760px){.head{padding:13px 0;display:block;text-align:center}.brand{display:inline-block}nav{justify-content:center;gap:12px;margin-top:12px}nav a{font-size:12px}.hero{padding:45px 0}.hero-grid,.flip-box,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:290px}.products{grid-template-columns:repeat(2,1fr);gap:13px}.product{padding:13px}.product-art{height:160px}.product-art .cup{transform:scale(.65)}section{padding:48px 0}.flip-box{padding:25px}.steps{gap:7px}.step{padding:14px 5px;font-size:13px}.map{height:330px}}
+@media(max-width:390px){.products{grid-template-columns:1fr}.product-art{height:180px}}
 </style>
 </head>
 <body>
-
-<header>
- <div class="logo">LAZO</div>
- <nav>
-  <a href="#home">Home</a>
-  <a href="#drinks">Drinks</a>
-  <a href="#experience">Experience</a>
-  <a href="#rewards">Rewards</a>
-  <a href="#contact">Contact</a>
- </nav>
-</header>
-
+<header><div class="wrap head">
+<a class="brand" href="#home">LAZO<small>QUALITY • TASTE • HAPPINESS</small></a>
+<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#flavours">Flavours</a><a href="#flipmix">Flip & Mix</a><a href="#rewards">Rewards</a><a href="#contact">Contact</a></nav>
+</div></header>
 <main>
-<section class="hero" id="home">
- <div>
-  <div class="eyebrow">QUALITY • TASTE • HAPPINESS</div>
-  <h1>A Fresh Twist<br>In Every Sip!</h1>
-  <p>Discover a delightful world of creamy milk drinks and exciting flavours. Experience something new with LAZO.</p>
-  <a class="btn" href="#drinks">Explore Our Drinks</a>
- </div>
- <div class="hero-art">
-  <div class="mini-bottle"></div>
-  <div class="cup"></div>
-  <div class="art-label">FLIP • MIX • ENJOY</div>
- </div>
-</section>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="kicker">QUALITY • TASTE • HAPPINESS</div><h1>A Fresh Twist<br>In Every Sip!</h1><p>Discover creamy milk drinks, exciting flavours and the signature LAZO Flip & Mix experience.</p><a class="btn orange" href="#flavours">Explore Flavours →</a></div>
+<div class="hero-art"><div class="cup" style="--drink:#e7cda1"><div class="mini" style="--flavour:#efad43"></div></div><div class="hero-sticker">FLIP • MIX • ENJOY</div></div>
+</div></section>
 
-<section id="drinks">
- <h2 class="heading">Our Delicious Flavours</h2>
- <p class="sub">Made for flavour lovers. Discover your favourite LAZO experience.</p>
- <div class="products">
-  <article class="product">
-   <div class="emoji">☕</div>
-   <h3>Coffee Jelly Milk</h3>
-   <p>Creamy milk with a coffee jelly twist.</p>
-  </article>
-  <article class="product">
-   <div class="emoji">🥭</div>
-   <h3>Mango Milk</h3>
-   <p>A delicious mango-inspired milk treat.</p>
-  </article>
-  <article class="product">
-   <div class="emoji">🍇</div>
-   <h3>Jamun Milk</h3>
-   <p>A unique fruity flavour to enjoy.</p>
-  </article>
-  <article class="product">
-   <div class="emoji">🍫</div>
-   <h3>Chocolate Milk</h3>
-   <p>Rich chocolate taste with creamy milk.</p>
-  </article>
-  <article class="product">
-   <div class="emoji">💚</div>
-   <h3>Pista Milk</h3>
-   <p>A delightful pistachio-inspired flavour.</p>
-  </article>
- </div>
-</section>
+<section id="flavours"><div class="wrap"><h2 class="section-title">Discover Our Flavours</h2><p class="section-sub">Six delicious choices. Find the LAZO flavour that makes you smile.</p>
+<div class="products">
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#75442c"><div class="mini" style="--flavour:#4a291b"></div></div></div><h3>Coffee Jelly Milk</h3><p>Creamy milk with a coffee jelly twist.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#f2b52e"><div class="mini" style="--flavour:#e88a19"></div></div></div><h3>Mango Milk</h3><p>A sunny, fruity mango-inspired treat.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#763b73"><div class="mini" style="--flavour:#552052"></div></div></div><h3>Jamun Milk</h3><p>A distinctive jamun flavour experience.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#67402f"><div class="mini" style="--flavour:#422519"></div></div></div><h3>Chocolate Milk</h3><p>Rich chocolate flavour with creamy milk.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#a6a66c"><div class="mini" style="--flavour:#788343"></div></div></div><h3>Pista Milk</h3><p>A smooth pistachio-inspired delight.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#65a56e"><div class="mini" style="--flavour:#34784c"></div></div></div><h3>Khus Milk</h3><p>A refreshing classic khus flavour.</p></article>
+</div></div></section>
 
-<section id="experience">
- <div class="flip">
-  <div>
-   <div class="eyebrow" style="color:#f5d18c">INTRODUCING OUR SPECIAL EXPERIENCE</div>
-   <h2>Flip. Mix. Enjoy!</h2>
-   <p>A special LAZO serving experience. Flip the flavour bottle, let the syrup or crush flow into your milk drink, mix and enjoy your favourite taste!</p>
-   <p><strong>One cup. Two parts. A whole new experience.</strong></p>
-  </div>
-  <div>
-   <div class="cup" style="margin:35px auto;background:#ffffff70"></div>
-   <div class="steps">
-    <div class="step"><b>01</b>Flip</div>
-    <div class="step"><b>02</b>Mix</div>
-    <div class="step"><b>03</b>Enjoy</div>
-   </div>
-  </div>
- </div>
-</section>
+<section id="flipmix"><div class="wrap"><div class="flip-box">
+<div><div class="kicker" style="color:#f8d18b">OUR SIGNATURE EXPERIENCE</div><h2>LAZO Flip & Mix</h2><p>A special flavour bottle sits above the cup lid. Flip the bottle to release the flavour into your milk, mix well and enjoy. A fun new way to enjoy your favourite drink.</p><strong>One cup. Two parts. A whole new experience.</strong></div>
+<div><div class="steps"><div class="step"><b>01</b>Flip the bottle</div><div class="step"><b>02</b>Mix well</div><div class="step"><b>03</b>Enjoy!</div></div></div>
+</div></div></section>
 
-<section id="rewards">
- <div class="reward">
-  <div style="font-size:35px">🎁</div>
-  <h2>LAZO Rewards Club</h2>
-  <p>Every visit brings you closer to a little happiness.</p>
-  <strong>10 Purchases = 1 Free Drink!</strong>
-  <p>Ask our team about joining the LAZO Rewards Club.</p>
- </div>
-</section>
+<section id="rewards"><div class="wrap"><div class="reward"><div style="font-size:38px">🏆</div><h2>LAZO Rewards Club</h2><p>Every visit brings you closer to a little happiness.</p><strong>10 Purchases = 1 Free Drink!</strong><p>Ask our team how to join the LAZO Rewards Club.</p></div></div></section>
 
-<section id="contact" class="contact">
- <h2 class="heading">Come Say Hello!</h2>
- <p class="sub">Follow LAZO and stay connected for new flavours and updates.</p>
- <a href="https://www.instagram.com/" target="_blank">Instagram</a>
- <a href="https://www.facebook.com/" target="_blank">Facebook</a>
- <a href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan" target="_blank">Find Us in Udaipur</a>
-</section>
+<section id="contact"><div class="wrap"><h2 class="section-title">Visit LAZO in Udaipur</h2><p class="section-sub">Come say hello, follow us and discover your new favourite flavour.</p>
+<div class="contact-grid">
+<div class="contact-card"><h3>Find LAZO</h3><p class="address">Jagdish Mandir Road, Gangaur Ghat,<br>Opposite Hanuman Ji Temple, Ambrai Ghat,<br>Udaipur, Rajasthan, India</p>
+<div class="socials"><a class="btn" href="https://wa.me/918696337844" target="_blank" rel="noopener">WhatsApp</a><a class="btn orange" href="https://www.instagram.com/lazo_milk/" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jagdish+Mandir+Road+Gangaur+Ghat+opposite+Hanuman+Ji+Temple+Ambrai+Ghat+Udaipur+Rajasthan+India" target="_blank" rel="noopener">Get Directions</a></div>
+</div>
+<div class="contact-card"><h3>Google Maps</h3><iframe class="map" title="LAZO location map" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Jagdish%20Mandir%20Road%2C%20Gangaur%20Ghat%2C%20opposite%20Hanuman%20Ji%20Temple%2C%20Ambrai%20Ghat%2C%20Udaipur%2C%20Rajasthan%2C%20India&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div>
+</div></div></section>
+
+<section><div class="wrap"><h2 class="section-title">LAZO Customer Login</h2><p class="section-sub">Customer mobile login and digital rewards will be connected securely.</p><div class="login-note">Mobile OTP login and the 10-purchase reward tracker need the existing Supabase project settings and a live SMS provider. This page does not pretend that login is active until that connection is tested.</div></div></section>
 </main>
-
-<footer>
- <div class="logo">LAZO</div>
- QUALITY • TASTE • HAPPINESS
- <div>Premium Milk Drinks</div>
- <small>© 2026 LAZO. All rights reserved.</small>
-</footer>
-
-</body>
-</html>
+<footer><a class="brand" href="#home">LAZO</a><div>QUALITY • TASTE • HAPPINESS</div><div>Thank you for choosing LAZO!</div><small>© 2026 LAZO. All rights reserved.</small></footer>
+</body></html>
