@@ -4,163 +4,225 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LAZO - Official Website</title>
+<title>LAZO - Premium Milk Drinks</title>
+<meta name="description" content="Discover LAZO Premium Milk Drinks. A new Flip & Mix experience.">
 <style>
+:root {
+  --green:#245c48;
+  --light:#f5f1e5;
+  --orange:#f1a64b;
+  --dark:#183b31;
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#fffaf5;color:#29221f}
-header{background:#5b263e;color:white;padding:25px;text-align:center}
-header h1{margin:0;font-size:36px;letter-spacing:4px}
-header p{margin:8px 0 0}
-nav{background:white;padding:15px;text-align:center;border-bottom:1px solid #eee}
-nav a{color:#5b263e;text-decoration:none;margin:0 8px;font-weight:bold}
-.hero{padding:55px 20px;text-align:center;background:#f7e5eb}
-.hero h2{font-size:30px;color:#5b263e}
-.btn{display:inline-block;background:#5b263e;color:white;padding:13px 22px;border:0;border-radius:7px;cursor:pointer}
-section{padding:30px 18px;text-align:center}
-h2{color:#5b263e}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px;max-width:800px;margin:auto}
-.product{background:white;padding:25px 12px;border-radius:12px;box-shadow:0 2px 10px #0001}
-.emoji{font-size:38px}
-.reward{background:#5b263e;color:white;border-radius:14px;padding:28px;max-width:650px;margin:auto}
-.reward h2{color:white}
-.login{max-width:350px;margin:auto;background:white;padding:22px;border-radius:12px;box-shadow:0 2px 10px #0001}
-input{width:100%;padding:13px;margin:10px 0;border:1px solid #ccc;border-radius:7px}
-button:disabled{opacity:.6}
-#message{font-size:14px;overflow-wrap:anywhere}
-footer{background:#29221f;color:white;text-align:center;padding:22px}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--light);color:var(--dark);
+ font-family:Arial, sans-serif;
+}
+header{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:17px 6%;background:#fffdf7;position:sticky;top:0;z-index:10;
+ box-shadow:0 2px 12px #183b3110;
+}
+.logo{font-size:30px;font-weight:900;letter-spacing:4px;color:var(--green)}
+nav a{color:var(--dark);text-decoration:none;margin-left:17px;font-size:14px;font-weight:bold}
+.hero{
+ padding:65px 7%;display:grid;grid-template-columns:1fr 1fr;
+ gap:35px;align-items:center;
+ background:linear-gradient(120deg,#e8efdc,#fff3df);
+}
+.eyebrow{color:#bd7830;font-weight:bold;letter-spacing:3px;font-size:12px}
+h1{font-size:58px;line-height:1.05;margin:15px 0;color:var(--green)}
+.hero p{font-size:17px;line-height:1.8;color:#53685c}
+.btn{
+ display:inline-block;background:var(--green);color:white;
+ padding:14px 24px;border-radius:30px;text-decoration:none;
+ font-weight:bold;margin-top:12px;
+}
+.hero-art{
+ min-height:310px;border-radius:35px;
+ background:linear-gradient(145deg,#d7e8c8,#f5c77f);
+ display:flex;align-items:center;justify-content:center;
+ position:relative;overflow:hidden;
+}
+.hero-art .cup{
+ width:170px;height:205px;border:5px solid #ffffffc9;
+ border-radius:18px 18px 42px 42px;
+ background:linear-gradient(90deg,#ffffffb5,#ffffff40,#ffffffa8);
+ position:relative;box-shadow:0 20px 30px #244b3440;
+}
+.cup:before{
+ content:"";position:absolute;top:-14px;left:-12px;
+ width:184px;height:20px;border-radius:10px;background:#fff;
+ border:2px solid #d5b56d;
+}
+.cup:after{
+ content:"LAZO";position:absolute;top:85px;left:0;width:100%;
+ text-align:center;font-size:27px;font-weight:900;letter-spacing:3px;color:var(--green);
+}
+.mini-bottle{
+ position:absolute;width:55px;height:78px;top:42px;left:calc(50% - 27px);
+ border:3px solid #fff;border-radius:12px 12px 7px 7px;
+ background:#f2ae4f;z-index:2;box-shadow:0 5px 15px #0002;
+}
+.mini-bottle:before{
+ content:"";position:absolute;top:-12px;left:15px;width:19px;height:12px;background:#fff;
+}
+.art-label{
+ position:absolute;bottom:22px;background:#fffdf1;color:var(--green);
+ padding:10px 17px;border-radius:30px;font-weight:bold;
+}
+section{padding:65px 7%}
+.heading{text-align:center;font-size:34px;color:var(--green);margin:0 0 12px}
+.sub{text-align:center;color:#66766b;line-height:1.7;max-width:600px;margin:0 auto 35px}
+.products{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;
+}
+.product{
+ background:#fffdf7;border-radius:23px;padding:23px 15px;text-align:center;
+ box-shadow:0 8px 25px #183b310c;border:1px solid #e9e5d9;
+}
+.product .emoji{font-size:48px}
+.product h3{color:var(--green);margin:13px 0 7px}
+.product p{font-size:13px;color:#778078;line-height:1.5}
+.flip{
+ background:#245c48;color:white;border-radius:30px;padding:38px;
+ display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;
+}
+.flip h2{font-size:34px;color:#f5d18c}
+.flip p{line-height:1.8;color:#e2eee5}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.step{background:#ffffff18;border-radius:15px;padding:16px;text-align:center}
+.step b{display:block;color:#f5d18c;font-size:24px;margin-bottom:8px}
+.reward{
+ background:#f6d89d;color:#234b39;border-radius:28px;
+ padding:35px;text-align:center;
+}
+.reward h2{font-size:30px}
+.reward p{line-height:1.8}
+.reward strong{font-size:23px}
+.contact{text-align:center}
+.contact a{color:var(--green);font-weight:bold;margin:8px;display:inline-block}
+footer{background:#183b31;color:#e8eee7;text-align:center;padding:30px 15px;line-height:2}
+footer .logo{color:#f5d18c}
+@media(max-width:700px){
+ header{display:block;text-align:center}
+ nav{margin-top:13px}
+ nav a{margin:0 7px;font-size:12px}
+ .hero{grid-template-columns:1fr;padding:45px 6%}
+ h1{font-size:43px}
+ .hero-art{min-height:280px}
+ .flip{grid-template-columns:1fr;padding:27px}
+ .steps{grid-template-columns:1fr}
+ section{padding:48px 6%}
+ .heading{font-size:29px}
+}
 </style>
 </head>
 <body>
 
 <header>
-<h1>LAZO</h1>
-<p>Quality • Taste • Happiness</p>
+ <div class="logo">LAZO</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#drinks">Drinks</a>
+  <a href="#experience">Experience</a>
+  <a href="#rewards">Rewards</a>
+  <a href="#contact">Contact</a>
+ </nav>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#products">Products</a>
-<a href="#rewards">Rewards</a>
-<a href="#login">Login</a>
-</nav>
+<main>
+<section class="hero" id="home">
+ <div>
+  <div class="eyebrow">QUALITY • TASTE • HAPPINESS</div>
+  <h1>A Fresh Twist<br>In Every Sip!</h1>
+  <p>Discover a delightful world of creamy milk drinks and exciting flavours. Experience something new with LAZO.</p>
+  <a class="btn" href="#drinks">Explore Our Drinks</a>
+ </div>
+ <div class="hero-art">
+  <div class="mini-bottle"></div>
+  <div class="cup"></div>
+  <div class="art-label">FLIP • MIX • ENJOY</div>
+ </div>
+</section>
 
-<div class="hero" id="home">
-<h2>Welcome to LAZO</h2>
-<p>Discover your favourite LAZO products.</p>
-<a class="btn" href="#products">Explore Products</a>
-</div>
+<section id="drinks">
+ <h2 class="heading">Our Delicious Flavours</h2>
+ <p class="sub">Made for flavour lovers. Discover your favourite LAZO experience.</p>
+ <div class="products">
+  <article class="product">
+   <div class="emoji">☕</div>
+   <h3>Coffee Jelly Milk</h3>
+   <p>Creamy milk with a coffee jelly twist.</p>
+  </article>
+  <article class="product">
+   <div class="emoji">🥭</div>
+   <h3>Mango Milk</h3>
+   <p>A delicious mango-inspired milk treat.</p>
+  </article>
+  <article class="product">
+   <div class="emoji">🍇</div>
+   <h3>Jamun Milk</h3>
+   <p>A unique fruity flavour to enjoy.</p>
+  </article>
+  <article class="product">
+   <div class="emoji">🍫</div>
+   <h3>Chocolate Milk</h3>
+   <p>Rich chocolate taste with creamy milk.</p>
+  </article>
+  <article class="product">
+   <div class="emoji">💚</div>
+   <h3>Pista Milk</h3>
+   <p>A delightful pistachio-inspired flavour.</p>
+  </article>
+ </div>
+</section>
 
-<section id="products">
-<h2>Our Products</h2>
-<p>Explore all LAZO products.</p>
-<div class="products">
-<div class="product"><div class="emoji">🥤</div><h3>Drinks</h3></div>
-<div class="product"><div class="emoji">🍓</div><h3>Jelly Milk</h3></div>
-<div class="product"><div class="emoji">🍫</div><h3>Chocolate</h3></div>
-<div class="product"><div class="emoji">🌹</div><h3>Special Products</h3></div>
-</div>
+<section id="experience">
+ <div class="flip">
+  <div>
+   <div class="eyebrow" style="color:#f5d18c">INTRODUCING OUR SPECIAL EXPERIENCE</div>
+   <h2>Flip. Mix. Enjoy!</h2>
+   <p>A special LAZO serving experience. Flip the flavour bottle, let the syrup or crush flow into your milk drink, mix and enjoy your favourite taste!</p>
+   <p><strong>One cup. Two parts. A whole new experience.</strong></p>
+  </div>
+  <div>
+   <div class="cup" style="margin:35px auto;background:#ffffff70"></div>
+   <div class="steps">
+    <div class="step"><b>01</b>Flip</div>
+    <div class="step"><b>02</b>Mix</div>
+    <div class="step"><b>03</b>Enjoy</div>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section id="rewards">
-<div class="reward">
-<h2>LAZO Rewards</h2>
-<h3>Buy 10 Times, Get 1 Free Drink!</h3>
-<p>Shop with LAZO and enjoy exciting rewards.</p>
-</div>
+ <div class="reward">
+  <div style="font-size:35px">🎁</div>
+  <h2>LAZO Rewards Club</h2>
+  <p>Every visit brings you closer to a little happiness.</p>
+  <strong>10 Purchases = 1 Free Drink!</strong>
+  <p>Ask our team about joining the LAZO Rewards Club.</p>
+ </div>
 </section>
 
-<section id="login">
-<h2>LAZO Customer Login</h2>
-<div class="login">
-<p>Login with your mobile number</p>
-<input id="phone" type="tel" placeholder="10 digit mobile number" maxlength="10">
-<button class="btn" id="sendButton" onclick="sendOTP()">Send OTP</button>
-
-<div id="otpArea" style="display:none">
-<p>Enter your 6-digit OTP</p>
-<input id="otp" type="text" inputmode="numeric" placeholder="Enter OTP" maxlength="6">
-<button class="btn" id="verifyButton" onclick="verifyOTP()">Verify OTP</button>
-</div>
-<p id="message" aria-live="polite"></p>
-</div>
+<section id="contact" class="contact">
+ <h2 class="heading">Come Say Hello!</h2>
+ <p class="sub">Follow LAZO and stay connected for new flavours and updates.</p>
+ <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+ <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+ <a href="https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan" target="_blank">Find Us in Udaipur</a>
 </section>
+</main>
 
 <footer>
-<h3>LAZO</h3>
-<p>Thank you for choosing us!</p>
-<p>© 2026 LAZO. All rights reserved.</p>
+ <div class="logo">LAZO</div>
+ QUALITY • TASTE • HAPPINESS
+ <div>Premium Milk Drinks</div>
+ <small>© 2026 LAZO. All rights reserved.</small>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-const SUPABASE_URL = "https://mnyznihcygtasrejudvj.supabase.co";
-const SUPABASE_KEY = "sb_publishable_ubyVVn7ts7luR4OIqDzJ-A_Rm9lkPsk";
-
-const db = window.supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_KEY
-);
-
-async function sendOTP(){
-  const mobile = document.getElementById("phone").value.trim();
-  const message = document.getElementById("message");
-  const button = document.getElementById("sendButton");
-
-  if(!/^[0-9]{10}$/.test(mobile)){
-    message.innerText = "Please enter a valid 10-digit mobile number.";
-    return;
-  }
-
-  button.disabled = true;
-  message.innerText = "Sending OTP...";
-
-  try {
-    const {error} = await db.auth.signInWithOtp({
-      phone: "+91" + mobile
-    });
-
-    if(error) throw error;
-
-    document.getElementById("otpArea").style.display = "block";
-    message.innerText = "OTP request successful. Check your registered test number or SMS.";
-  } catch(error) {
-    message.innerText = "OTP error: " + error.message;
-  } finally {
-    button.disabled = false;
-  }
-}
-
-async function verifyOTP(){
-  const mobile = document.getElementById("phone").value.trim();
-  const otp = document.getElementById("otp").value.trim();
-  const message = document.getElementById("message");
-  const button = document.getElementById("verifyButton");
-
-  if(!/^[0-9]{10}$/.test(mobile) || !/^[0-9]{6}$/.test(otp)){
-    message.innerText = "Enter a valid mobile number and 6-digit OTP.";
-    return;
-  }
-
-  button.disabled = true;
-  message.innerText = "Verifying OTP...";
-
-  try {
-    const {error} = await db.auth.verifyOtp({
-      phone: "+91" + mobile,
-      token: otp,
-      type: "sms"
-    });
-
-    if(error) throw error;
-
-    message.innerText = "Welcome to LAZO! Login successful.";
-  } catch(error) {
-    message.innerText = "Verification error: " + error.message;
-  } finally {
-    button.disabled = false;
-  }
-}
-</script>
 
 </body>
 </html>
