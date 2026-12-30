@@ -1,11 +1,127 @@
-SELECT table_name, column_name, data_type
-FROM information_schema.columns
-WHERE table_schema = 'public'
-AND table_name IN (
-  'customer_profiles',
-  'customer_stamps',
-  'purchase_codes',
-  'reward_redemptions',
-  'lazo_admins'
-)
-ORDER BY table_name, ordinal_position;
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LAZO milk drinks — Quality, Taste, Happiness. Discover our signature Flip & Mix experience in Udaipur.">
+<title>LAZO | Quality • Taste • Happiness</title>
+<style>
+:root{--green:#14543d;--deep:#0b3829;--cream:#fff9ed;--orange:#f28b35;--ink:#20372d;--muted:#68786e;--line:#e9e2d3}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit}.wrap{width:min(1160px,92%);margin:auto}header{background:#fffdf7;position:sticky;top:0;z-index:20;box-shadow:0 3px 18px #163c2c12}.head{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:32px;font-weight:900;letter-spacing:4px;color:var(--green);text-decoration:none}.brand small{display:block;font-size:9px;letter-spacing:2px;text-align:center}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-size:14px;font-weight:700;color:var(--ink)}nav a:hover{color:var(--orange)}.hero{background:linear-gradient(120deg,#e5f0dc,#fff0d8);padding:70px 0}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.kicker{color:#b66c29;font-size:12px;font-weight:800;letter-spacing:3px}.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;color:var(--green);margin:14px 0}.hero p{font-size:18px;line-height:1.7;color:#53685c;max-width:560px}.btn{display:inline-block;border:0;border-radius:30px;padding:14px 23px;background:var(--green);color:white;text-decoration:none;font-weight:800;cursor:pointer}.btn.orange{background:var(--orange)}.btn:disabled{opacity:.55;cursor:not-allowed}.hero-art{min-height:340px;border-radius:30px;background:radial-gradient(circle at 50% 35%,#fff9e8,#c9dfb7);display:grid;place-items:center;position:relative;overflow:hidden}.cup{width:150px;height:190px;border:5px solid #fff;border-radius:12px 12px 38px 38px;background:linear-gradient(90deg,#ffffffa8,#fff5,#ffffff99),var(--drink,#b87945);position:relative;box-shadow:0 18px 25px #244b3430}.cup:before{content:"";position:absolute;top:-14px;left:-10px;width:160px;height:20px;border-radius:9px;background:#f8f7ed;border:2px solid #d7d1bd}.cup:after{content:"LAZO";position:absolute;top:78px;left:0;width:100%;text-align:center;font-size:25px;font-weight:900;letter-spacing:2px;color:white;text-shadow:0 1px 3px #3338}.mini{position:absolute;z-index:2;width:48px;height:68px;top:-54px;left:47px;border-radius:9px 9px 6px 6px;border:3px solid white;background:var(--flavour,#e9a23c);box-shadow:0 4px 9px #0002}.mini:before{content:"";position:absolute;width:18px;height:10px;top:-10px;left:12px;border-radius:4px;background:#f8f7ed;border:1px solid #ccc}.hero-sticker{position:absolute;bottom:20px;left:20px;background:#fffdf0;padding:10px 16px;border-radius:25px;color:var(--green);font-weight:900}section{padding:66px 0}.section-title{text-align:center;color:var(--green);font-size:clamp(28px,4vw,38px);margin:0 0 10px}.section-sub{text-align:center;color:var(--muted);line-height:1.6;margin:0 auto 34px;max-width:650px}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:#fff;border:1px solid var(--line);border-radius:23px;padding:22px;text-align:center;box-shadow:0 8px 24px #163c2c0c}.product-art{height:190px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(145deg,#fffdf6,#f4efdf);overflow:hidden}.product-art .cup{transform:scale(.78)}.product h3{color:var(--green);margin:18px 0 7px}.product p{color:var(--muted);font-size:14px;line-height:1.5;margin:0}.flip-box{background:var(--green);color:white;border-radius:28px;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.flip-box h2{color:#f8d18b;font-size:36px;margin:10px 0}.flip-box p{line-height:1.8;color:#e7f0e9}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:#ffffff18;border-radius:16px;padding:18px 10px;text-align:center}.step b{display:block;color:#ffd88f;font-size:25px;margin-bottom:8px}.reward{background:#f6d99e;border-radius:25px;text-align:center;padding:35px 20px;color:#254a38}.reward h2{margin:8px 0}.reward strong{font-size:clamp(22px,3vw,30px)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:stretch}.contact-card,.panel{background:white;border:1px solid var(--line);border-radius:22px;padding:25px}.contact-card h3,.panel h3{color:var(--green);margin-top:0}.address{line-height:1.8;color:#53685c}.map{width:100%;height:390px;border:0;border-radius:16px}.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.socials .btn{font-size:14px;padding:12px 17px}.auth-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.panel p{color:var(--muted);line-height:1.6}.field{display:block;width:100%;padding:13px 14px;margin:8px 0 13px;border:1px solid #d9d2c5;border-radius:12px;font-size:16px;background:#fff}.status{margin-top:12px;padding:12px;border-radius:12px;background:#f2f5ef;color:#31513d;line-height:1.5;min-height:20px}.status.error{background:#fff0ed;color:#9b3324}.hidden{display:none!important}.stampbar{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin:16px 0}.stamp{height:29px;border-radius:8px;border:1px solid #c7d4c8;background:#f4f6f1}.stamp.filled{background:var(--orange);border-color:var(--orange)}.small{font-size:12px;color:var(--muted)}footer{background:var(--deep);color:#edf3e9;text-align:center;padding:34px 15px;line-height:2}footer .brand{color:#f7d28f}@media(max-width:760px){.head{padding:13px 0;display:block;text-align:center}.brand{display:inline-block}nav{justify-content:center;gap:12px;margin-top:12px}nav a{font-size:12px}.hero{padding:45px 0}.hero-grid,.flip-box,.contact-grid,.auth-grid{grid-template-columns:1fr}.hero-art{min-height:290px}.products{grid-template-columns:repeat(2,1fr);gap:13px}.product{padding:13px}.product-art{height:160px}.product-art .cup{transform:scale(.65)}section{padding:48px 0}.flip-box{padding:25px}.steps{gap:7px}.step{padding:14px 5px;font-size:13px}.map{height:330px}}@media(max-width:390px){.products{grid-template-columns:1fr}.product-art{height:180px}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header><div class="wrap head"><a class="brand" href="#home">LAZO<small>QUALITY • TASTE • HAPPINESS</small></a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#flavours">Flavours</a><a href="#flipmix">Flip & Mix</a><a href="#rewards">Rewards</a><a href="#customer">Login</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="kicker">QUALITY • TASTE • HAPPINESS</div><h1>A Fresh Twist<br>In Every Sip!</h1><p>Discover creamy milk drinks, exciting flavours and the signature LAZO Flip & Mix experience.</p><a class="btn orange" href="#flavours">Explore Flavours →</a></div><div class="hero-art"><div class="cup" style="--drink:#e7cda1"><div class="mini" style="--flavour:#efad43"></div></div><div class="hero-sticker">FLIP • MIX • ENJOY</div></div></div></section>
+<section id="flavours"><div class="wrap"><h2 class="section-title">Discover Our Flavours</h2><p class="section-sub">Six delicious choices. Find the LAZO flavour that makes you smile.</p><div class="products">
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#75442c"><div class="mini" style="--flavour:#4a291b"></div></div></div><h3>Coffee Jelly Milk</h3><p>Creamy milk with a coffee jelly twist.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#f2b52e"><div class="mini" style="--flavour:#e88a19"></div></div></div><h3>Mango Milk</h3><p>A sunny, fruity mango-inspired treat.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#763b73"><div class="mini" style="--flavour:#552052"></div></div></div><h3>Jamun Milk</h3><p>A distinctive jamun flavour experience.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#67402f"><div class="mini" style="--flavour:#422519"></div></div></div><h3>Chocolate Milk</h3><p>Rich chocolate flavour with creamy milk.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#a6a66c"><div class="mini" style="--flavour:#788343"></div></div></div><h3>Pista Milk</h3><p>A smooth pistachio-inspired delight.</p></article>
+<article class="product"><div class="product-art"><div class="cup" style="--drink:#65a56e"><div class="mini" style="--flavour:#34784c"></div></div></div><h3>Khus Milk</h3><p>A refreshing classic khus flavour.</p></article>
+</div></div></section>
+<section id="flipmix"><div class="wrap"><div class="flip-box"><div><div class="kicker" style="color:#f8d18b">OUR SIGNATURE EXPERIENCE</div><h2>LAZO Flip & Mix</h2><p>A special flavour bottle sits above the cup lid. Flip the bottle to release the flavour into your milk, mix well and enjoy. A fun new way to enjoy your favourite drink.</p><strong>One cup. Two parts. A whole new experience.</strong></div><div><div class="steps"><div class="step"><b>01</b>Flip the bottle</div><div class="step"><b>02</b>Mix well</div><div class="step"><b>03</b>Enjoy!</div></div></div></div></div></section>
+<section id="rewards"><div class="wrap"><div class="reward"><div style="font-size:38px">🏆</div><h2>LAZO Rewards Club</h2><p>Every visit brings you closer to a little happiness.</p><strong>10 Purchases = 1 Free Drink!</strong><p>Log in below to see your stamp progress.</p></div></div></section>
+<section id="customer"><div class="wrap"><h2 class="section-title">LAZO Customer & Admin Login</h2><p class="section-sub">Sign in with your registered mobile number to see your LAZO rewards.</p><div class="auth-grid">
+<div class="panel"><h3>Customer Login</h3><label for="phone">Mobile number (India)</label><input class="field" id="phone" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" maxlength="10"><button class="btn" id="sendOtp">Send OTP</button><div id="otpArea" class="hidden"><label for="otp">Enter OTP</label><input class="field" id="otp" inputmode="numeric" autocomplete="one-time-code" placeholder="6-digit OTP" maxlength="6"><label for="customerName">Your name (new customers)</label><input class="field" id="customerName" autocomplete="name" placeholder="Full name"><button class="btn orange" id="verifyOtp">Verify & Login</button></div><div id="customerStatus" class="status" aria-live="polite"></div><div id="customerDashboard" class="hidden"><h3 id="welcomeName">Welcome</h3><p><strong id="stampCount">0</strong> / 10 purchases</p><div class="stampbar" id="stampBar"></div><p id="rewardMessage"></p><button class="btn" id="logoutCustomer">Logout</button></div></div>
+<div class="panel"><h3>LAZO Admin</h3><p>Admin account se login karein. Sirf authorised LAZO admin hi purchase code bana sakta hai aur customer ke stamps add kar sakta hai.</p><label for="adminEmail">Admin email</label><input class="field" id="adminEmail" type="email" autocomplete="username" placeholder="Admin email"><label for="adminPassword">Password</label><input class="field" id="adminPassword" type="password" autocomplete="current-password" placeholder="Admin password"><button class="btn" id="adminLogin">Admin Login</button><div id="adminStatus" class="status" aria-live="polite"></div><div id="adminTools" class="hidden"><h3>Generate purchase code</h3><button class="btn orange" id="generateCode">Generate 10-minute code</button><div id="generatedCode" class="status"></div><h3>Give customer stamp</h3><label for="adminCustomerPhone">Customer mobile number</label><input class="field" id="adminCustomerPhone" inputmode="tel" placeholder="10-digit mobile number" maxlength="10"><label for="purchaseCode">Purchase code</label><input class="field" id="purchaseCode" inputmode="numeric" placeholder="Enter code"><button class="btn" id="redeemCode">Verify code & add stamp</button><div id="redeemStatus" class="status"></div><button class="btn" id="adminLogout">Admin Logout</button></div></div>
+</div><p class="small">OTP delivery depends on your Supabase phone/SMS provider configuration. The test OTP is for setup only; activate and test a real SMS provider before inviting customers.</p></div></section>
+<section id="contact"><div class="wrap"><h2 class="section-title">Visit LAZO in Udaipur</h2><p class="section-sub">Come say hello, follow us and discover your new favourite flavour.</p><div class="contact-grid"><div class="contact-card"><h3>Find LAZO</h3><p class="address">Jagdish Mandir Road, Gangaur Ghat,<br>Opposite Hanuman Ji Temple, Ambrai Ghat,<br>Udaipur, Rajasthan, India</p><div class="socials"><a class="btn" href="https://wa.me/918696337844" target="_blank" rel="noopener">WhatsApp</a><a class="btn orange" href="https://www.instagram.com/lazo_milk/" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jagdish+Mandir+Road+Gangaur+Ghat+opposite+Hanuman+Ji+Temple+Ambrai+Ghat+Udaipur+Rajasthan+India" target="_blank" rel="noopener">Get Directions</a></div></div><div class="contact-card"><h3>Google Maps</h3><iframe class="map" title="LAZO location map" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Jagdish%20Mandir%20Road%2C%20Gangaur%20Ghat%2C%20opposite%20Hanuman%20Ji%20Temple%2C%20Ambrai%20Ghat%2C%20Udaipur%2C%20Rajasthan%2C%20India&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe></div></div></div></section>
+</main><footer><a class="brand" href="#home">LAZO</a><div>QUALITY • TASTE • HAPPINESS</div><div>Thank you for choosing LAZO!</div><small>© 2026 LAZO. All rights reserved.</small></footer>
+<script>
+(() => {
+  const SUPABASE_URL = 'https://mnyznihcygtasrejudvj.supabase.co';
+  const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_ubyVVn7ts7luR4OIqDzJ-A_Rm9lkPsk';
+  const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+  const $ = id => document.getElementById(id);
+  const show = (id, yes=true) => $(id).classList.toggle('hidden', !yes);
+  const msg = (id, value, error=false) => { $(id).textContent=value; $(id).classList.toggle('error',error); };
+  const phone10 = value => value.replace(/\D/g,'').slice(-10);
+  const phoneIntl = value => '+91' + phone10(value);
+  let signedUser = null;
+
+  $('sendOtp').addEventListener('click', async () => {
+    const phone = phone10($('phone').value);
+    if(phone.length !== 10){msg('customerStatus','Please enter a valid 10-digit mobile number.',true);return;}
+    $('sendOtp').disabled=true; msg('customerStatus','Sending OTP…');
+    const {error} = await client.auth.signInWithOtp({phone:phoneIntl(phone),options:{shouldCreateUser:true}});
+    $('sendOtp').disabled=false;
+    if(error){msg('customerStatus',error.message,true);return;}
+    show('otpArea',true); msg('customerStatus','OTP request sent. Enter the OTP received on your phone.');
+  });
+
+  async function loadCustomer(user){
+    signedUser=user;
+    const phone = phone10(user.phone || $('phone').value);
+    const name = $('customerName').value.trim();
+    let {data:profile,error:profileError} = await client.from('customer_profiles').select('id,full_name,phone').eq('id',user.id).maybeSingle();
+    if(profileError){msg('customerStatus','Login worked, but profile could not be loaded: '+profileError.message,true);return;}
+    if(!profile){
+      if(!name){msg('customerStatus','Please enter your full name and verify again, or contact LAZO staff.',true);return;}
+      const {data:newProfile,error} = await client.from('customer_profiles').insert({id:user.id,full_name:name,phone:phone}).select('id,full_name,phone').single();
+      if(error){msg('customerStatus','Profile could not be saved: '+error.message,true);return;}
+      profile=newProfile;
+    }
+    const {data:stamps,error:stampError} = await client.from('customer_stamps').select('id').eq('customer_id',user.id);
+    if(stampError){msg('customerStatus','Could not load stamps: '+stampError.message,true);return;}
+    const {data:rewards,error:rewardError} = await client.from('reward_redemptions').select('id,reward_name,redeemed_at').eq('customer_id',user.id).order('redeemed_at',{ascending:false});
+    if(rewardError){msg('customerStatus','Could not load rewards: '+rewardError.message,true);return;}
+    const count=(stamps||[]).length;
+    const redeemed=(rewards||[]).length;
+    const progress=Math.max(0,count-(redeemed*10));
+    $('welcomeName').textContent='Welcome, '+(profile.full_name||'LAZO Customer');
+    $('stampCount').textContent=count;
+    $('stampBar').innerHTML='';
+    for(let i=0;i<10;i++){const d=document.createElement('span');d.className='stamp'+(i<Math.min(progress,10)?' filled':'');$('stampBar').appendChild(d);}
+    $('rewardMessage').textContent=progress>=10?'You have a free drink available. Please show this screen to LAZO staff.':(10-progress)+' more purchase(s) to your next free drink.';
+    show('customerDashboard',true);msg('customerStatus','You are logged in.');
+  }
+
+  $('verifyOtp').addEventListener('click',async()=>{
+    const phone=phone10($('phone').value), token=$('otp').value.trim();
+    if(phone.length!==10||!token){msg('customerStatus','Enter your mobile number and OTP.',true);return;}
+    $('verifyOtp').disabled=true;msg('customerStatus','Verifying OTP…');
+    const {data,error}=await client.auth.verifyOtp({phone:phoneIntl(phone),token,type:'sms'});
+    $('verifyOtp').disabled=false;
+    if(error){msg('customerStatus',error.message,true);return;}
+    await loadCustomer(data.user);
+  });
+  $('logoutCustomer').addEventListener('click',async()=>{await client.auth.signOut();signedUser=null;show('customerDashboard',false);show('otpArea',false);msg('customerStatus','Logged out.');});
+
+  $('adminLogin').addEventListener('click',async()=>{
+    const email=$('adminEmail').value.trim(),password=$('adminPassword').value;
+    if(!email||!password){msg('adminStatus','Enter admin email and password.',true);return;}
+    $('adminLogin').disabled=true;msg('adminStatus','Signing in…');
+    const {data,error}=await client.auth.signInWithPassword({email,password});
+    $('adminLogin').disabled=false;
+    if(error){msg('adminStatus',error.message,true);return;}
+    msg('adminStatus','Signed in. Admin-only functions will verify your access.');show('adminTools',true);
+  });
+  $('generateCode').addEventListener('click',async()=>{
+    msg('generatedCode','Generating code…');
+    const {data,error}=await client.functions.invoke('generate-purchase-code');
+    if(error){msg('generatedCode','Could not generate code: '+error.message,true);return;}
+    const code=data?.code||data?.purchase_code||data?.purchaseCode;
+    if(!code){msg('generatedCode','Function responded, but the code field was not found. Response: '+JSON.stringify(data),true);return;}
+    msg('generatedCode','Purchase code: '+code+' (share with the customer for this purchase only).');
+  });
+  $('redeemCode').addEventListener('click',async()=>{
+    const phone=phone10($('adminCustomerPhone').value),code=$('purchaseCode').value.trim();
+    if(phone.length!==10||!code){msg('redeemStatus','Enter customer 10-digit mobile number and purchase code.',true);return;}
+    msg('redeemStatus','Checking code and adding stamp…');
+    const {data,error}=await client.functions.invoke('redeem-purchase-code',{body:{phone,code}});
+    if(error){msg('redeemStatus','Could not add stamp: '+error.message,true);return;}
+    if(data?.error){msg('redeemStatus',data.error,true);return;}
+    msg('redeemStatus',(data?.customer_name||'Customer')+' — stamp added. Total stamps: '+(data?.total_stamps??'updated')+'.');
+    $('purchaseCode').value='';
+  });
+  $('adminLogout').addEventListener('click',async()=>{await client.auth.signOut();show('adminTools',false);msg('adminStatus','Admin logged out.');});
+
+  client.auth.getSession().then(async({data})=>{
+    const user=data?.session?.user;
+    if(user?.phone){$('phone').value=phone10(user.phone);await loadCustomer(user);}
+  });
+})();
+</script>
+</body></html>
